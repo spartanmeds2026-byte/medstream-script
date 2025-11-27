@@ -1,0 +1,29 @@
+{
+  "functions": {
+    "api/cron/*.js": {
+      "maxDuration": 300
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cron/categories",
+      "schedule": "0 2 * * *"
+    },
+    {
+      "path": "/api/cron/contacts", 
+      "schedule": "0 3 * * *"
+    },
+    {
+      "path": "/api/cron/orders",
+      "schedule": "*/30 * * * *"
+    },
+    {
+      "path": "/api/cron/products",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/updateOrder",
+      "schedule": "0 0 1 1 *"
+    }
+  ]
+} 
